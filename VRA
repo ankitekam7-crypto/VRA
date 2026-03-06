@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BRS Comedy & Blog</title>
+
+<style>
+body{
+font-family: Arial;
+margin:0;
+background:#f2f2f2;
+}
+
+header{
+background:#ff4d4d;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+nav{
+background:#222;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+section{
+padding:40px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:20px auto;
+max-width:800px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>BRS FUNNY COMEDY</h1>
+<p>Welcome to BRS Comedy & Blogging Website</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#funny">Funny</a>
+<a href="#blog">Blog</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<div class="card">
+<h2>About BRS</h2>
+<p>BRS एक Funny और Comedy Website है जहाँ आपको मजेदार जोक्स, वीडियो और ब्लॉग मिलेंगे।</p>
+</div>
+</section>
+
+<section id="funny">
+<div class="card">
+<h2>Funny Jokes</h2>
+<p>Teacher: Homework क्यों नहीं किया?</p>
+<p>Student: Sir, बिजली नहीं थी!</p>
+<p>Teacher: तो मोबाइल चार्ज कैसे था?</p>
+<p>Student: Sir... पड़ोसी के यहाँ से 😄</p>
+</div>
+</section>
+
+<section id="blog">
+<div class="card">
+<h2>Blog</h2>
+<p>यहाँ आप Comedy Stories, Funny News और Blogging कर सकते हैं।</p>
+</div>
+</section>
+
+<section id="contact">
+<div class="card">
+<h2>Contact</h2>
+<p>Email: brswebsite@gmail.com</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 BRS Comedy Blog | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
